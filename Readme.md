@@ -1,4 +1,4 @@
-# ash (just an idea yet)
+# ash
 
 `ash` is a safe replacement for `rm` with restore support, filters, and metadata.
 
